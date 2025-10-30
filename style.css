@@ -1,0 +1,46 @@
+/*Прижатие футера*/
+* {
+margin: 0;
+padding: 0;
+}
+html, body {
+height: 100%;
+}
+.wrapper {
+display: flex;
+flex-direction: column;
+min-height: 100%;
+}
+.content {
+flex: 1 0 auto;
+    background-color: cyan;
+}
+.footer {
+flex: 0 0 auto;
+}
+
+a {
+    color: lightslategrey;
+}
+.menu a {
+    color: navy;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-around;
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style-type: none;
+}
+
+a:hover {
+    background-color: crimson;
+    height: 20px;
+}
